@@ -1,0 +1,115 @@
+{
+  "schema": "brand-truth/facts/v1",
+  "generated_at": "2026-12-30T14:37:03.055Z",
+  "input": "linear.app",
+  "domain": "linear.app",
+  "sources": [
+    {
+      "id": "brand_api",
+      "name": "Context.dev Brand API",
+      "endpoint": "POST https://api.context.dev/v1/brand",
+      "request": {
+        "type": "by_domain",
+        "domain": "linear.app"
+      },
+      "credits": 10,
+      "replayed": true
+    },
+    {
+      "id": "homepage_scrape",
+      "name": "Context.dev Scrape API",
+      "endpoint": "POST https://api.context.dev/v1/web/scrape",
+      "request": {
+        "url": "https://linear.app"
+      },
+      "credits": 1,
+      "replayed": true
+    }
+  ],
+  "facts": {
+    "name": {
+      "value": "Linear",
+      "source": "Context.dev Brand API",
+      "field": "brand.name"
+    },
+    "domain": {
+      "value": "linear.app",
+      "source": "Context.dev Brand API",
+      "field": "brand.domain"
+    },
+    "description": {
+      "value": "Linear is a product development system for teams and AI agents to plan, build, and review software. It brings customer feedback, plans, specifications, issues, projects, code, and reviews together in a shared system. Its tools support product intake and planning, software development, agent workflows, code review, and recurring operations, with integrations for services such as Slack, GitHub, Figma, and Sentry. Linear also offers a GraphQL API and TypeScript SDK for building apps and agents on its platform.",
+      "source": "Context.dev Brand API",
+      "field": "brand.description"
+    },
+    "slogan": {
+      "value": "The place where your team builds.",
+      "source": "Context.dev Brand API",
+      "field": "brand.slogan"
+    },
+    "language": {
+      "value": "en",
+      "source": "Context.dev Brand API",
+      "field": "brand.language"
+    },
+    "socials": {
+      "value": {
+        "x": "https://x.com/linear",
+        "youtube": "https://youtube.com/@linear",
+        "github": "https://github.com/linear",
+        "linkedin": "https://linkedin.com/company/linearapp",
+        "instagram": "https://instagram.com/linear_app",
+        "facebook": "https://facebook.com/pages/Linearapp/641126879692279"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.socials"
+    },
+    "industries": {
+      "value": [
+        "Technology / Software (B2B)",
+        "Technology / Developer Tools & APIs"
+      ],
+      "source": "Context.dev Brand API",
+      "field": "brand.industries"
+    },
+    "employees": {
+      "value": {
+        "count": null,
+        "min": 51,
+        "max": 200
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.employees",
+      "note": "range or count as returned by the API; not shown on the company's site necessarily"
+    },
+    "headquarters": {
+      "value": {
+        "city": "San Francisco",
+        "region": "California",
+        "postal_code": "94103",
+        "country": "United States"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.address"
+    },
+    "links": {
+      "value": {
+        "careers": "https://linear.app/careers",
+        "privacy": "https://linear.app/privacy",
+        "terms": "https://linear.app/terms",
+        "contact": "https://linear.app/contact",
+        "blog": "https://linear.app/now",
+        "pricing": "https://linear.app/pricing"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.links"
+    }
+  },
+  "excluded": [],
+  "canonical": {
+    "short": "Linear is a product development system for teams and AI agents to plan, build, and review software.",
+    "standard": "Linear is a product development system for teams and AI agents to plan, build, and review software. It brings customer feedback, plans, specifications, issues, projects, code, and reviews together in a shared system.",
+    "long": "Linear is a product development system for teams and AI agents to plan, build, and review software. It brings customer feedback, plans, specifications, issues, projects, code, and reviews together in a shared system. Its tools support product intake and planning, software development, agent workflows, code review, and recurring operations, with integrations for services such as Slack, GitHub, Figma, and Sentry. Linear also offers a GraphQL API and TypeScript SDK for building apps and agents on its platform. Its slogan is \"The place where your team builds\".",
+    "source_field": "brand.description"
+  }
+}

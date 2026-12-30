@@ -1,0 +1,111 @@
+{
+  "schema": "brand-truth/facts/v1",
+  "generated_at": "2026-12-30T14:36:09.660Z",
+  "input": "notion.so",
+  "domain": "notion.so",
+  "sources": [
+    {
+      "id": "brand_api",
+      "name": "Context.dev Brand API",
+      "endpoint": "POST https://api.context.dev/v1/brand",
+      "request": {
+        "type": "by_domain",
+        "domain": "notion.so"
+      },
+      "credits": 10,
+      "replayed": true
+    },
+    {
+      "id": "homepage_scrape",
+      "name": "Context.dev Scrape API",
+      "endpoint": "POST https://api.context.dev/v1/web/scrape",
+      "request": {
+        "url": "https://notion.so"
+      },
+      "credits": 1,
+      "replayed": true
+    }
+  ],
+  "facts": {
+    "name": {
+      "value": "Notion",
+      "source": "Context.dev Brand API",
+      "field": "brand.name"
+    },
+    "domain": {
+      "value": "notion.so",
+      "source": "Context.dev Brand API",
+      "field": "brand.domain"
+    },
+    "description": {
+      "value": "Notion provides a shared workspace where companies can bring together knowledge, documents, projects, meetings, and connected tools. Its platform helps teams find and reuse information, coordinate work, and give AI agents shared company context. Notion also offers controls for how agents access and use that context.",
+      "source": "Context.dev Brand API",
+      "field": "brand.description"
+    },
+    "slogan": {
+      "value": "A shared brain for your team and agents.",
+      "source": "Context.dev Brand API",
+      "field": "brand.slogan"
+    },
+    "language": {
+      "value": "en",
+      "source": "Context.dev Brand API",
+      "field": "brand.language"
+    },
+    "socials": {
+      "value": {
+        "x": "https://x.com/notionhq"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.socials"
+    },
+    "industries": {
+      "value": [
+        "Technology / Software (B2B)",
+        "Technology / Artificial Intelligence & Machine Learning"
+      ],
+      "source": "Context.dev Brand API",
+      "field": "brand.industries"
+    },
+    "homepage_title": {
+      "value": "A shared brain for your team and agents | Notion",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.title"
+    },
+    "homepage_meta_description": {
+      "value": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.description"
+    },
+    "homepage_site_name": {
+      "value": "Notion",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.siteName"
+    },
+    "homepage_final_url": {
+      "value": "https://www.notion.com/",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "url"
+    },
+    "homepage_canonical_url": {
+      "value": "https://www.notion.com/",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.canonicalUrl"
+    },
+    "domain_aliases": {
+      "value": [
+        "notion.com"
+      ],
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "url / metadata.canonicalUrl",
+      "note": "other domains the homepage redirected to or names as canonical"
+    }
+  },
+  "excluded": [],
+  "canonical": {
+    "short": "Notion provides a shared workspace where companies can bring together knowledge, documents, projects, meetings, and connected tools.",
+    "standard": "Notion provides a shared workspace where companies can bring together knowledge, documents, projects, meetings, and connected tools. Its platform helps teams find and reuse information, coordinate work, and give AI agents shared company context.",
+    "long": "Notion provides a shared workspace where companies can bring together knowledge, documents, projects, meetings, and connected tools. Its platform helps teams find and reuse information, coordinate work, and give AI agents shared company context. Notion also offers controls for how agents access and use that context. Its slogan is \"A shared brain for your team and agents\".",
+    "source_field": "brand.description"
+  }
+}

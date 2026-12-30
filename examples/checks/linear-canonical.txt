@@ -1,0 +1,1 @@
+Linear is a product development system for teams and AI agents to plan, build, and review software. It brings customer feedback, plans, specifications, issues, projects, code, and reviews together in a shared system.

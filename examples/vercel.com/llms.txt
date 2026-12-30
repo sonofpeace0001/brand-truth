@@ -1,0 +1,30 @@
+# Vercel
+
+> Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents. Its platform includes deployment and compute services, global content delivery, observability and security, plus an agent stack with AI model access, sandboxes, workflows, and SDKs.
+
+Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents. Its platform includes deployment and compute services, global content delivery, observability and security, plus an agent stack with AI model access, sandboxes, workflows, and SDKs. Vercel also supports frameworks such as Next.js and offers tools for building and hosting platforms, marketing sites, and commerce experiences. Its slogan is "The autonomous stack for every app and agent".
+
+- Official site: https://vercel.com
+- Slogan: The autonomous stack for every app and agent.
+- Industry: Technology / Cloud Infrastructure & DevOps; Technology / Developer Tools & APIs; Technology / Artificial Intelligence & Machine Learning
+- Headquarters: San Jose, California, United States
+
+## Pages
+
+- [Careers](https://vercel.com/careers)
+- [Privacy](https://vercel.com/legal/privacy-notice)
+- [Terms](https://vercel.com/legal/terms)
+- [Contact](https://vercel.com/contact/sales)
+- [Blog](https://vercel.com/blog)
+- [Pricing](https://vercel.com/pricing)
+
+## Profiles
+
+- [x](https://x.com/vercel)
+- [instagram](https://instagram.com/vercel)
+- [linkedin](https://linkedin.com/company/vercel)
+- [github](https://github.com/vercel)
+- [facebook](https://facebook.com/VercelHQ)
+- [youtube](https://youtube.com/@VercelHQ)
+
+<!-- Draft made by brand-truth from Context.dev data. Review before publishing at /llms.txt. -->

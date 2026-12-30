@@ -1,0 +1,30 @@
+# Linear
+
+> Linear is a product development system for teams and AI agents to plan, build, and review software. It brings customer feedback, plans, specifications, issues, projects, code, and reviews together in a shared system.
+
+Linear is a product development system for teams and AI agents to plan, build, and review software. It brings customer feedback, plans, specifications, issues, projects, code, and reviews together in a shared system. Its tools support product intake and planning, software development, agent workflows, code review, and recurring operations, with integrations for services such as Slack, GitHub, Figma, and Sentry. Linear also offers a GraphQL API and TypeScript SDK for building apps and agents on its platform. Its slogan is "The place where your team builds".
+
+- Official site: https://linear.app
+- Slogan: The place where your team builds.
+- Industry: Technology / Software (B2B); Technology / Developer Tools & APIs
+- Headquarters: San Francisco, California, United States
+
+## Pages
+
+- [Careers](https://linear.app/careers)
+- [Privacy](https://linear.app/privacy)
+- [Terms](https://linear.app/terms)
+- [Contact](https://linear.app/contact)
+- [Blog](https://linear.app/now)
+- [Pricing](https://linear.app/pricing)
+
+## Profiles
+
+- [x](https://x.com/linear)
+- [youtube](https://youtube.com/@linear)
+- [github](https://github.com/linear)
+- [linkedin](https://linkedin.com/company/linearapp)
+- [instagram](https://instagram.com/linear_app)
+- [facebook](https://facebook.com/pages/Linearapp/641126879692279)
+
+<!-- Draft made by brand-truth from Context.dev data. Review before publishing at /llms.txt. -->

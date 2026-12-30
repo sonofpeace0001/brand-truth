@@ -1,0 +1,132 @@
+{
+  "schema": "brand-truth/facts/v1",
+  "generated_at": "2026-12-30T17:02:50.933Z",
+  "input": "vercel.com",
+  "domain": "vercel.com",
+  "sources": [
+    {
+      "id": "brand_api",
+      "name": "Context.dev Brand API",
+      "endpoint": "POST https://api.context.dev/v1/brand",
+      "request": {
+        "type": "by_domain",
+        "domain": "vercel.com"
+      },
+      "credits": 10,
+      "replayed": true
+    },
+    {
+      "id": "homepage_scrape",
+      "name": "Context.dev Scrape API",
+      "endpoint": "POST https://api.context.dev/v1/web/scrape",
+      "request": {
+        "url": "https://vercel.com"
+      },
+      "credits": 1,
+      "replayed": true
+    }
+  ],
+  "facts": {
+    "name": {
+      "value": "Vercel",
+      "source": "Context.dev Brand API",
+      "field": "brand.name"
+    },
+    "domain": {
+      "value": "vercel.com",
+      "source": "Context.dev Brand API",
+      "field": "brand.domain"
+    },
+    "description": {
+      "value": "Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents. Its platform includes deployment and compute services, global content delivery, observability and security, plus an agent stack with AI model access, sandboxes, workflows, and SDKs. Vercel also supports frameworks such as Next.js and offers tools for building and hosting platforms, marketing sites, and commerce experiences.",
+      "source": "Context.dev Brand API",
+      "field": "brand.description"
+    },
+    "slogan": {
+      "value": "The autonomous stack for every app and agent.",
+      "source": "Context.dev Brand API",
+      "field": "brand.slogan"
+    },
+    "language": {
+      "value": "en",
+      "source": "Context.dev Brand API",
+      "field": "brand.language"
+    },
+    "socials": {
+      "value": {
+        "x": "https://x.com/vercel",
+        "instagram": "https://instagram.com/vercel",
+        "linkedin": "https://linkedin.com/company/vercel",
+        "github": "https://github.com/vercel",
+        "facebook": "https://facebook.com/VercelHQ",
+        "youtube": "https://youtube.com/@VercelHQ"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.socials"
+    },
+    "industries": {
+      "value": [
+        "Technology / Cloud Infrastructure & DevOps",
+        "Technology / Developer Tools & APIs",
+        "Technology / Artificial Intelligence & Machine Learning"
+      ],
+      "source": "Context.dev Brand API",
+      "field": "brand.industries"
+    },
+    "employees": {
+      "value": {
+        "count": null,
+        "min": 501,
+        "max": 1000
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.employees",
+      "note": "range or count as returned by the API; not shown on the company's site necessarily"
+    },
+    "headquarters": {
+      "value": {
+        "street_address": "Covina Avenue",
+        "city": "San Jose",
+        "region": "California",
+        "postal_code": "95123",
+        "country": "United States"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.address"
+    },
+    "links": {
+      "value": {
+        "careers": "https://vercel.com/careers",
+        "privacy": "https://vercel.com/legal/privacy-notice",
+        "terms": "https://vercel.com/legal/terms",
+        "contact": "https://vercel.com/contact/sales",
+        "blog": "https://vercel.com/blog",
+        "pricing": "https://vercel.com/pricing"
+      },
+      "source": "Context.dev Brand API",
+      "field": "brand.links"
+    },
+    "homepage_title": {
+      "value": "Agentic Infrastructure - Vercel",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.title"
+    },
+    "homepage_meta_description": {
+      "value": "The autonomous stack for every app and agent.",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.description"
+    },
+    "homepage_site_name": {
+      "value": "Vercel",
+      "source": "Context.dev Scrape API (homepage)",
+      "field": "metadata.siteName"
+    }
+  },
+  "excluded": [],
+  "canonical": {
+    "short": "Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents.",
+    "standard": "Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents. Its platform includes deployment and compute services, global content delivery, observability and security, plus an agent stack with AI model access, sandboxes, workflows, and SDKs.",
+    "long": "Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents. Its platform includes deployment and compute services, global content delivery, observability and security, plus an agent stack with AI model access, sandboxes, workflows, and SDKs. Vercel also supports frameworks such as Next.js and offers tools for building and hosting platforms, marketing sites, and commerce experiences. Its slogan is \"The autonomous stack for every app and agent\".",
+    "source_field": "brand.description"
+  }
+}

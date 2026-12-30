@@ -1,0 +1,1 @@
+Vercel provides infrastructure and tools for building, deploying, and running web apps, AI apps, and agents. Its platform includes deployment and compute services, global content delivery, observability and security, plus an agent stack with AI model access, sandboxes, workflows, and SDKs.

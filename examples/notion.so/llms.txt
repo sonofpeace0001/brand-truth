@@ -1,0 +1,16 @@
+# Notion
+
+> Notion provides a shared workspace where companies can bring together knowledge, documents, projects, meetings, and connected tools. Its platform helps teams find and reuse information, coordinate work, and give AI agents shared company context.
+
+Notion provides a shared workspace where companies can bring together knowledge, documents, projects, meetings, and connected tools. Its platform helps teams find and reuse information, coordinate work, and give AI agents shared company context. Notion also offers controls for how agents access and use that context. Its slogan is "A shared brain for your team and agents".
+
+- Official site: https://notion.so
+- Also served at: notion.com
+- Slogan: A shared brain for your team and agents.
+- Industry: Technology / Software (B2B); Technology / Artificial Intelligence & Machine Learning
+
+## Profiles
+
+- [x](https://x.com/notionhq)
+
+<!-- Draft made by brand-truth from Context.dev data. Review before publishing at /llms.txt. -->

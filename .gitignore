@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+*.key
+*_api_key
+.secrets/
+
+# raw API responses and scraped third-party pages stay local
+raw/
+*-local-results/
+brand-truth-local-results/
+
+# generated output in the working directory
+/brand-truth/
+
+# demo working files and video (the video ships as a release asset)
+demo/work/
+demo/qa/
+demo/qa-frames/
+*.mp4
+
+# os
+.DS_Store
+node_modules/
